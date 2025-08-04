@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XML Espresso Demo</string>
+    
+    <!-- Main Activity strings -->
+    <string name="welcome_message">Добро пожаловать в демо приложение!</string>
+    <string name="login_button">Войти</string>
+    <string name="profile_button">Профиль</string>
+    <string name="settings_button">Настройки</string>
+    
+    <!-- Login form strings -->
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Пароль</string>
+    <string name="email_error">Email не может быть пустым</string>
+    <string name="password_error">Пароль должен содержать минимум 6 символов</string>
+    <string name="login_success">Успешный вход!</string>
+    
+    <!-- Profile strings -->
+    <string name="profile_title">Профиль пользователя</string>
+    <string name="user_name">Имя пользователя</string>
+    <string name="user_email">Email пользователя</string>
+    <string name="save_profile">Сохранить профиль</string>
+    
+    <!-- Settings strings -->
+    <string name="settings_title">Настройки</string>
+    <string name="dark_theme">Темная тема</string>
+    <string name="notifications">Уведомления</string>
+    <string name="language">Язык</string>
+    
+    <!-- New Activities strings -->
+    <string name="list_button">Список</string>
+    <string name="intents_button">Интенты</string>
+    <string name="list_title">Прокручиваемый список</string>
+    <string name="intents_title">Тестирование интентов</string>
+    <string name="send_sms">Отправить SMS</string>
+    <string name="open_browser">Открыть браузер</string>
+    <string name="share_text">Поделиться</string>
+    <string name="phone_number">Номер телефона</string>
+    <string name="sms_message">Сообщение SMS</string>
+    <string name="url_address">URL адрес</string>
+    <string name="share_content">Контент для шаринга</string>
+</resources>

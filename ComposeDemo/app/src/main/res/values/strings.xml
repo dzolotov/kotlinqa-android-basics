@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compose Demo</string>
+    
+    <!-- Navigation -->
+    <string name="home">Главная</string>
+    <string name="counter">Счетчик</string>
+    <string name="form">Форма</string>
+    <string name="settings">Настройки</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_title">Добро пожаловать в Compose!</string>
+    <string name="welcome_subtitle">Демонстрация возможностей Jetpack Compose</string>
+    
+    <!-- Counter Screen -->
+    <string name="counter_title">Счетчик: %d</string>
+    <string name="increment">+1</string>
+    <string name="decrement">-1</string>
+    <string name="reset">Сброс</string>
+    
+    <!-- Form Screen -->
+    <string name="form_title">Регистрация</string>
+    <string name="name_label">Имя</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Пароль</string>
+    <string name="submit">Отправить</string>
+    <string name="success_message">Форма отправлена успешно!</string>
+    <string name="error_empty_field">Поле не может быть пустым</string>
+    <string name="error_invalid_email">Неверный формат email</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings_title">Настройки</string>
+    <string name="dark_theme">Темная тема</string>
+    <string name="notifications_enabled">Уведомления</string>
+    <string name="auto_backup">Автосохранение</string>
+</resources>
